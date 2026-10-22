@@ -1,3 +1,4 @@
 # hello-world
 
-## Author- `Vikas Kumar`
+## Author- `VIKAS KUMAR`
+## `@vikasdotkom`
